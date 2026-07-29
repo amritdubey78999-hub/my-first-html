@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <h1>University Registration Form</h1>
+        <p>please fill out the form below to register</p>
+        <hr>
+        <h2>Personal Details</h2>
+        <form>
+        <lable for="firstname">First Name:</lable>
+        <input type="text" name="username" id="firstname" placeholder="e.g: Arjun" required>
+        <br></br>
+        <lable for="lastname">Last name:</lable>
+        <input type="text" name="surname" id="surname" placeholder="e.g: Sharma">
+        <br></br>
+        <lable for="dob">DOB:</lable>
+        <input type="date" name="dob" id="dob">
+        <h3>Gender</h3>
+        <lable for="male">Male</lable>
+        <input type="radio" name="gender" id="male" value="male">
+        <br>
+        <lable for="female">Female</lable>
+        <input type="radio" name="gender" id="female" value="female"> 
+        <br>
+        <lable for="others">Other</lable>
+        <input type="radio" name="gender" id="other" value="others">
+        <br>
+        <h3>Upload your photo:</h3>
+        <input type="file" name="file">
+        <hr>
+        <h2>Conctact Information</h2>
+        <lable for="email">Email Address:</lable>
+        <input type="email" name="email" id="email" placeholder="you@example.com" required>
+        <br>
+        <lable for="number">phone number:</lable>
+        <input type="tel" name="number" id="number" placeholder="8339320">
+        <br>
+        <lable for="Address">Mailing Address</lable>
+        <br>
+        <textarea name="Address" id="Address" rows="2" cols="15"></textarea>
+        <hr>
+        <h2>Acedemic Information</h2>
+        <lable for="course">Select your course:</lable>
+        <select name="course" id="course">
+             <option value="CSE">CSE</option>
+             <option value="ME">ME</option>
+             <option value="CE">CE</option>
+        </select>
+        <h3>Extracurricular Activities</h3>
+        <lable for="sports">Sports</lable>
+        <input type="checkbox" name="interest" id="sports" value="sports">
+        <br>
+        <lable for="music">Music&Arts</lable>
+        <input type="checkbox" name="interest" id="music" value="music">
+        <br>
+        <lable for="technology">Technology</lable>
+        <input type="checkbox" name="interest" id="technology" value="technology">
+        <br>
+        <lable for="voluntering">voluntering</lable>
+        <input type="checkbox" name="interest" id="voluntering" value="voluntering">
+        <br>
+        <hr>
+        <h2>
+            Create Your account
+        </h2>
+        <lable for="pas">Create Password:</lable>
+        <input type="password" name="password" id="pas">
+        <br>
+        <lable for="sec">Security Question:</lable>
+        <select name="securityQ" id="sec">
+            <option value="Fpet name">What was your First pet's name?</option>
+        </select>
+        <br>
+
+        <lable for="secu">Security Answer</lable>
+        <input type="text" name="answer" id="secu">
+        <br><br>
+        <lable for="terms">I agree to the Terms and Conditions.</lable>
+        <input type="checkbox" name="t n c" id="terms">
+        <hr>
+        <input type="submit" value="register"><!--older method-->
+        <button type="submit">Register</button>
+        <button type="reset">Clear form</button>
+        
