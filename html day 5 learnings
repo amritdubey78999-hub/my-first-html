@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>This is our media website</h1>
+   <!--<audio src="./audiocopper-dark-571483.mp3" controls>ordinary audio</audio>-->
+    <video src="./44E22F1B-CEB0-4EA6-A75B-64822DA05465.mp4" controls height="200px" width="200px"></video>
+   
+    <audio controls>
+        <source src="./audiocopper-dark-571483.mp3" type="audio/mp3">
+        <!-- jitna chahe utna add kar skte h -->
+    </audio>
+    <!--<video controls>-->
+        <!--<source src="./44E22F1B-CEB0-4EA6-A75B-64822DA05465.mp4" width="200px" height="200px">
+        <!-- yha jitna chahe utna add kar skte h -->
+    <!--</video>-->
+</body>
+</html>
